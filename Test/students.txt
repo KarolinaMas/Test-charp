@@ -1,0 +1,2 @@
+Petras,10
+Ana,4
